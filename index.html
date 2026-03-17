@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate.br - Chat IA em Destaque & Planos!</title>
+    <meta name="description" content="StudyMate.br: Plataforma com IA, chat em modal destacado, planos acessíveis, navegação aprimorada e design roxo/rosa.">
+    <meta name="keywords" content="estudos, inteligência artificial, chat ia modal, StudyMate.br, plano 19.99, voltar ao topo">
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="mainHeader">
+        <img src="img/ChatGPT Image 27 de mai. de 2025, 13_31_29.png" alt="Logo StudyMate.br" class="logo">
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#funcionalidades">Funcionalidades</a></li>
+                <li><a href="#planos">Planos</a></li>
+                <li><a href="#como-funciona">Como Funciona</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#equipe">Equipe</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>A inteligência artificial eleva seus estudos ao próximo nível</h1>
+            <p>Descubra uma nova forma de aprender com resumos inteligentes, cronogramas personalizados e ferramentas de foco inovadoras.</p>
+            <div class="hero-cta-buttons">
+                <a href="#planos" onclick="scrollToSection(event, 'planos')" class="botao botao-rosa-planos">
+                    <i class="fas fa-tags"></i> Ver Nossos Planos
+                </a>
+                <a href="javascript:void(0);" onclick="openChatAsModal('Como o StudyMate pode me ajudar?')" class="botao botao-roxo-chat">
+                     <i class="fas fa-comments"></i> Converse com a IA
+                </a>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre o StudyMate.br</h2>
+            <p>No StudyMate.br, acreditamos que a inteligência artificial pode revolucionar a forma como você aprende. Desenvolvemos uma plataforma completa que integra IA para otimizar cada etapa da sua jornada de estudos. Nosso objetivo é simples: tornar o aprendizado mais eficiente, personalizado e agradável.</p>
+            <p>Nossa equipe é apaixonada por educação e tecnologia, e trabalhamos incansavelmente para criar ferramentas que realmente façam a diferença na vida dos estudantes. Desde a geração automática de resumos até a criação de cronogramas dinâmicos, cada funcionalidade é pensada para se adaptar às suas necessidades individuais e ajudá-lo a alcançar seus objetivos acadêmicos com confiança.</p>
+        </section>
+
+        <section id="funcionalidades">
+            <h2>Funcionalidades Poderosas Impulsionadas por IA</h2>
+            <ul>
+                <li><i class="fas fa-magic"></i> <div><strong>Resumos Inteligentes:</strong> A IA analisa seus materiais e gera resumos concisos, destacando os pontos cruciais para uma revisão rápida e eficaz.</div></li>
+                <li><i class="fas fa-calendar-alt"></i> <div><strong>Cronogramas Personalizados:</strong> Planeje seus estudos de forma otimizada com cronogramas criados sob medida, considerando seus horários, matérias e prazos.</div></li>
+                <li><i class="fas fa-lightbulb"></i> <div><strong>Dicas de Produtividade e Foco:</strong> Receba insights e técnicas baseadas em IA para melhorar sua concentração e maximizar seu tempo de estudo.</div></li>
+                <li><i class="fas fa-chart-line"></i> <div><strong>Acompanhamento de Progresso:</strong> Monitore seu desempenho e identifique áreas que precisam de mais atenção, com relatórios gerados pela IA. (Funcionalidade futura)</div></li>
+                <li><i class="fas fa-question-circle"></i> <div><strong>Assistente Virtual Inteligente:</strong> Tire suas dúvidas e obtenha explicações rápidas sobre os temas que você está estudando.</div></li>
+                <li><i class="fas fa-mobile-alt"></i> <div><strong>Acesso Multiplataforma:</strong> Estude quando e onde quiser, com acesso fácil em diversos dispositivos.</div></li>
+            </ul>
+        </section>
+
+        <section id="planos">
+            <h2>Nossos Planos Flexíveis</h2>
+            <p style="text-align:center; color: var(--text-light); margin-bottom: 3rem; max-width: 700px; margin-left:auto; margin-right:auto;">
+                Escolha o plano ideal para impulsionar seus estudos e alcançar seus objetivos com o poder da IA.
+            </p>
+            <div class="planos-container">
+                <div class="plano-card-detalhado">
+                    <h3>Plano Gratuito</h3>
+                    <div class="plano-preco-detalhado">
+                        <span class="moeda">R$</span>0<span class="periodo">/mês</span>
+                    </div>
+                    <p style="color:var(--text-light); font-size:0.9rem; min-height: 60px;">Comece a explorar os recursos básicos do StudyMate.br sem custo algum.</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Resumos IA (5 por dia)</li>
+                        <li><i class="fas fa-check"></i> Cronograma de Estudos Básico</li>
+                        <li><i class="fas fa-check"></i> Dicas de Produtividade Genéricas</li>
+                        <li><i class="fas fa-check"></i> Assistente Virtual (Respostas básicas)</li>
+                        <li><i class="fas fa-times" style="color: #aaa;"></i> Acompanhamento de Progresso Detalhado</li>
+                        <li><i class="fas fa-times" style="color: #aaa;"></i> Suporte Prioritário</li>
+                    </ul>
+                    <a href="javascript:void(0);" onclick="openChatAsModal('Quero o plano gratuito!')" class="botao botao-assinar free">
+                        <i class="fas fa-rocket"></i> Começar Gratuitamente
+                    </a>
+                </div>
+
+                <div class="plano-card-detalhado premium">
+                    <h3>Plano Pro</h3>
+                    <div class="plano-preco-detalhado">
+                        <span class="moeda">R$</span>19<span style="font-size:1.8rem; vertical-align:baseline;">,99</span><span class="periodo">/mês</span>
+                    </div>
+                    <p style="color:var(--text-light); font-size:0.9rem; min-height: 60px;">Desbloqueie todo o potencial da IA para uma experiência de estudo completa e otimizada.</p>
+                    <ul>
+                        <li><i class="fas fa-star"></i> Tudo do Plano Gratuito, mais:</li>
+                        <li><i class="fas fa-check"></i> Resumos IA ILIMITADOS e Avançados</li>
+                        <li><i class="fas fa-check"></i> Cronogramas Inteligentes e Adaptativos</li>
+                        <li><i class="fas fa-check"></i> Dicas de Foco Personalizadas por IA</li>
+                        <li><i class="fas fa-check"></i> Acompanhamento de Progresso Detalhado</li>
+                        <li><i class="fas fa-check"></i> Assistente Virtual com Respostas Aprofundadas</li>
+                        <li><i class="fas fa-check"></i> Suporte Prioritário VIP</li>
+                    </ul>
+                    <a href="javascript:void(0);" onclick="openChatAsModal('Quero assinar o Plano Pro de R$19,99!')" class="botao botao-assinar premium">
+                        <i class="fas fa-crown"></i> Assinar Plano Pro
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="como-funciona">
+            <h2>Como o StudyMate.br transforma seus estudos</h2>
+            <ol>
+                <li><strong>Cadastre-se Gratuitamente:</strong> Crie sua conta e comece a explorar o poder da IA em seus estudos.</li>
+                <li><strong>Informe Seus Materiais:</strong> Compartilhe seus textos, PDFs ou links para que a IA possa analisá-los.</li>
+                <li><strong>Personalize Seu Cronograma:</strong> Defina suas matérias, horários disponíveis e prazos para um plano de estudos sob medida.</li>
+                <li><strong>Receba Resumos Inteligentes:</strong> Obtenha resumos claros e objetivos dos seus materiais em segundos.</li>
+                <li><strong>Acompanhe Seu Progresso:</strong> Visualize seu desempenho e ajuste seu plano conforme necessário. (Funcionalidade futura)</li>
+                <li><strong>Maximize Seu Foco:</strong> Utilize as dicas e ferramentas de produtividade para um aprendizado mais eficiente.</li>
+            </ol>
+        </section>
+
+        <section id="depoimentos">
+            <h2>O que nossos usuários estão dizendo</h2>
+            <div class="depoimento-card">
+                <p>"O StudyMate.br revolucionou a forma como eu estudo para as provas. Os resumos da IA são incríveis e economizaram muito tempo!"</p>
+                <p class="depoimento-autor">- Ana Paula, Estudante de Direito</p>
+            </div>
+            <div class="depoimento-card">
+                <p>"Finalmente consegui organizar meus horários de estudo de forma eficiente com o cronograma personalizado. Recomendo muito!"</p>
+                <p class="depoimento-autor">- João Silva, Estudante de Engenharia</p>
+            </div>
+            <div class="depoimento-card">
+                <p>"As dicas de foco me ajudaram a manter a concentração durante as longas sessões de estudo. Uma ferramenta essencial para qualquer estudante!"</p>
+                <p class="depoimento-autor">- Maria Oliveira, Estudante de Medicina</p>
+            </div>
+        </section>
+
+        <section id="equipe">
+            <h2>Nossa Equipe</h2>
+            <div class="equipe-grid">
+                <div class="equipe-card">
+                    <img src="img/Livia.jpeg" alt="Foto de Livia Ferreira">
+                    <h3>Livia Ferreira</h3>
+                    <p>Fundadora & CEO</p>
+                    <p>Responsável pela visão estratégica e desenvolvimento geral da plataforma. Apaixonada por inovação e pelo potencial da IA na educação.</p>
+                    <div>
+                        <a href="https://instagram.com/_liviafs_" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Livia Ferreira" class="social-icon-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/559891535402" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Livia Ferreira" class="social-icon-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="equipe-card">
+                    <img src="img/Evelly.jpeg" alt="Foto de Evelly Costa">
+                    <h3>Evelly Costa</h3>
+                    <p>Desenvolvedora de IA</p>
+                    <p>Especialista em inteligência artificial e aprendizado de máquina. Dedicada a criar algoritmos inteligentes que otimizam seus estudos.</p>
+                    <div>
+                        <a href="https://instagram.com/cst.evelly" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Evelly Costa" class="social-icon-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/5585984034214" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Evelly Costa" class="social-icon-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="equipe-card">
+                    <img src="img/Thauanne.jpeg" alt="Foto de Thauanne Francine">
+                    <h3>Thauanne Francine</h3>
+                    <p>Designer de UX/UI</p>
+                    <p>Responsável pela experiência do usuário e design da interface. Focada em criar uma plataforma intuitiva e agradável de usar.</p>
+                    <div>
+                        <a href="https://instagram.com/tataluna_15" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Thauanne Francine" class="social-icon-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/55987511775" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Thauanne Francine" class="social-icon-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="equipe-card">
+                    <img src="img/Cauã.jpeg" alt="Foto de Cauã Ferreira">
+                    <h3>Cauã Ferreira</h3>
+                    <p>Especialista em Educação</p>
+                    <p>Professor com mais de 10 anos de experiência. Garante que o conteúdo e as funcionalidades estejam alinhados com as melhores práticas pedagógicas.</p>
+                    <div>
+                        <a href="https://instagram.com/caua_ferreira_61" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Cauã Ferreira" class="social-icon-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/558591291870" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Cauã Ferreira" class="social-icon-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Fale Conosco</h2>
+            <p>Tem alguma dúvida, sugestão ou feedback? Adoraríamos ouvir você!</p>
+            <p>Siga-nos no <strong>Instagram <a href="https://www.instagram.com/studymate.br" target="_blank" rel="noopener noreferrer" style="color: var(--accent-pink); text-decoration: underline;">@studymate.br</a></strong></p>
+            <p>Envie um e-mail para: <a href="mailto:contato@studymate.com" style="color: var(--accent-pink); text-decoration: underline;">contato@studymate.com</a></p>
+        </section>
+
+        <section id="cta-final">
+            <h2>Pronto para estudar de forma mais inteligente?</h2>
+            <p>Experimente o StudyMate.br e descubra o poder da inteligência artificial nos seus estudos!</p>
+            <a href="javascript:void(0);" onclick="openChatAsModal('Quero saber mais sobre o StudyMate!')" class="botao-principal">
+               <i class="fas fa-brain"></i> Converse com a IA Agora
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="currentYear">2024</span> StudyMate.br – IA para um aprendizado inteligente</p>
+        <p><a href="/termos-de-uso">Termos de Uso</a> | <a href="/politica-de-privacidade">Política de Privacidade</a></p>
+        <p>Feito com <i class="fas fa-heart" style="color: var(--accent-pink);"></i> em Pacatuba, Ceará</p>
+    </footer>
+
+    <button id="backToTopBtn" title="Voltar ao Topo" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <button id="chat-float-button" onclick="openChatAsCorner()" aria-label="Abrir chat com assistente IA">
+        <i class="fas fa-comments"></i>
+    </button>
+
+    <div id="chat-overlay"></div>
+
+    <div id="chat-container">
+        <button id="chat-close-button" onclick="closeChat()">✖</button>
+        <h2><span class="icon">🎓</span> Assistente de Estudos IA</h2>
+        <div id="mensagens"></div>
+        <div id="quick-questions-chat"></div>
+        <div class="typing-indicator" id="typingIndicator">
+            <span class="avatar bot-avatar">🤖</span>
+            <div class="text-content">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div id="input-area">
+            <input id="pergunta" type="text" placeholder="Digite sua dúvida aqui..." autocomplete="off"/>
+            <button onclick="enviarPergunta()" id="sendButton">
+                Enviar <span class="send-icon">🚀</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
